@@ -1,0 +1,11 @@
+README.md
+setup.py
+qwen_special_agent/__init__.py
+qwen_special_agent/cli.py
+qwen_special_agent/core.py
+qwen_special_agent.egg-info/PKG-INFO
+qwen_special_agent.egg-info/SOURCES.txt
+qwen_special_agent.egg-info/dependency_links.txt
+qwen_special_agent.egg-info/entry_points.txt
+qwen_special_agent.egg-info/top_level.txt
+tests/test_agent.py
